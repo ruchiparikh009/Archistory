@@ -1,0 +1,9 @@
+{
+  "name": "ArciStory",
+  "description": "An augmented reality architectural education app exploring the scientific logistics behind historical monuments with 3D blueprints, interactive maps, and AI insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
